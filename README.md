@@ -3,16 +3,6 @@
 Produkcje P0–P4 realizujące adaptację siatki trójkątów algorytmem
 Newest Vertex Bisection.
 
-## Instalacja
-
-1. Programy Graphviza (`dot`, `neato`) muszą być w PATH:
-   - Windows: https://graphviz.org/download/ (podczas instalacji zaznacz „Add Graphviz to the system PATH”)
-   - Linux: `sudo apt install graphviz`, macOS: `brew install graphviz`
-2. Pakiety Pythona:
-   ```
-   python -m pip install -r requirements.txt
-   ```
-
 ## Uruchomienie
 
 ```
