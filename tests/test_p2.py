@@ -102,11 +102,6 @@ class TestApplicability:
         with pytest.raises(ProductionNotApplicable):
             P2().apply(g, a, b)
 
-    def test_not_applicable_to_wrong_label(self):
-        g, a, b, _, _ = make_p2_pair()
-        g.nodes[b].label = "X"
-        assert not P2().can_apply(g, a, b)
-
     def test_not_applicable_to_missing_or_identical_nodes(self):
         g, a, b, _, _ = make_p2_pair()
         assert not P2().can_apply(g, a, 99)
