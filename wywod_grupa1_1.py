@@ -5,11 +5,11 @@ from driver import Driver
 
 
 def start_graph() -> CPGraph:
-    # Współrzędne odczytane z rysunku (slajd 9 z NewestVertex_part2.pdf).
+    # Współrzędne
     L, R, TOP, BOT = (-3.5, 0.0), (3.5, 0.0), (0.0, 1.7), (0.0, -2.1)
     A, C = (0.1, 0.8), (0.2, -0.1)
     g = CPGraph()
-    # każdy trójkąt: (peak, ., .) - bond 1 (naprzeciw peaku) jest krawędzią podziału (RE)
+
     g.add_element(L, BOT, C, refinement_bond=1, node_id=2)
     g.add_element(R, BOT, C, refinement_bond=1, node_id=3)
     g.add_element(A, TOP, R, refinement_bond=1, node_id=4)
